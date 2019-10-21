@@ -15,3 +15,5 @@
 13. Leave the rest empty and click "Add"
 14. Click "Apply"
 15. Done, you can now use it as you would any other docker by clicking on the logo and selecting WebUI.
+
+(Thanks to reddit user: [/u/Ricostyle21](https://www.reddit.com/user/Ricostyle21)) for this write up.)
