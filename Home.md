@@ -1,7 +1,7 @@
 # Unraid Install
 
 1. Add the Gaps repository to 'Template list' at the bottom of the Docker screen on unraid:
-"https://github.com/JasonHHouse/Gaps"
+"https://github.com/Knoxie/UnraidTemplates"
 
 2. Click add new docker
 
