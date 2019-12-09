@@ -1,7 +1,8 @@
 ## Gaps supports creating a list that can be read by Radarr.
 ![Step 1](https://i.imgur.com/kmikynV.png)
 
-## Add a new list in Radarr by going to Settings -> Lists -> Click the Plus sign.
+## Add a new list in Radarr by going to:
+### Settings -> Lists -> Click the Plus sign. ###
 ![Step 2](https://i.imgur.com/MTR4hip.png)
 
 ## Select the "StevenLu" list. ##
