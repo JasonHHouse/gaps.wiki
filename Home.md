@@ -9,4 +9,4 @@
 
 4. Run/Modify config to fit your needs.
 
-Or if you sue the [Community Applications Plugin](https://lime-technology.com/forums/topic/38582-plug-in-community-applications/), search for Gaps there.
+Or if you sue the [Community Applications Plugin](https://forums.unraid.net/topic/85461-support-gaps/), search for Gaps there.
