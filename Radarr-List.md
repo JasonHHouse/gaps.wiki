@@ -13,7 +13,7 @@
 * Select the settings you would like the list to follow.
 * To get your URL, go into Gaps > RSS. Select the library you want and the RSS will open on the page. Copy the URL and past it into the Sonarr URL field. The URL should look something like "http://192.168.1.8:8484/rss/c51c432ae94e316d52570550f915ecbcd71bede8/1"
 * Test -> on Success save.
-![Step 4](https://i.imgur.com/Cpdu3jw.png)
+![Step 4](https://i.imgur.com/TZjhb4g.png)
 
 ## Choose the movies to add by adding a new movie from a list. ##
 ![Step 5](https://i.imgur.com/Br7ya9C.png)
