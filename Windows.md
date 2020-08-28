@@ -10,7 +10,7 @@ Extract the zip file where you want to run Gaps. Program Files or in your user f
 
 Open a command prompt and navigate to the folder. Run _start.bat_ and gaps will startup.
 
-Open your preferred browser and navigate to [http://localhost:8080](http://localhost:8080)
+Open your preferred browser and navigate to [http://localhost:8484](http://localhost:8484)
 
 ## Updating
 
