@@ -8,11 +8,50 @@ Extract the zip file where you want to run Gaps.
 
 Download the latest application-custom.yml file from [master](https://github.com/JasonHHouse/gaps/blob/master/application-custom.yml)
 
-Open the yml file in your text editor of choice. Update the _spring.datasource.url_ and _info.app.storageFolder_ to use a folder location of your choice. Save the file and move it into the same folder as the gaps.jar.
+In <pre>/Applications/GapsAsJar/application-custom.yml</pre> change the following:
+<pre>url: jdbc:sqlite:/Applications/GapsAsJar/data/gaps.db #Change to folder that gaps has permission to read, write, and delete in.</pre>
+and
+<pre>storageFolder: /Applications/GapsAsJar/data #Change to folder that gaps has permission to read, write, and delete in.</pre>
 
-Open a command prompt and navigate to the folder. 
+in <pre>~/Library/LaunchAgents</pre> create the file: <pre>org.user.gaps.plist</pre> with the following content:
 
-$ java -Dspring.config.location=classpath:file:application-custom.yml -Dspring.profiles.active=custom -jar gaps.jar
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+    <dict>
+	<key>EnvironmentVariables</key>
+    	<dict>
+        	<key>PATH</key>
+        	<string>/Library/Java/Home/bin:$PATH</string>
+    	</dict>
+		<key>WorkingDirectory</key>
+    	<string>/Applications/GapsAsJar</string>
+        <key>Label</key>
+        <string>org.user.gaps.plist</string>
+        <key>ProgramArguments</key>
+          <array>
+            <string>/usr/bin/java</string>
+            <string>-Dspring.config.location=classpath:file:application-custom.yml</string>
+            <string>-Dspring.profiles.active=custom</string>
+            <string>-jar</string>
+            <string>gaps.jar</string>
+         </array>
+        <key>RunAtLoad</key>
+            <true/>
+        <key>KeepAlive</key>
+            <true/>
+        <key>StandardErrorPath</key>
+            <string>logs/gaps-launchd.log</string>
+        <key>StandardOutPath</key>
+            <string>logs/gaps-launchd.log</string>
+    </dict>
+</plist>
+```
+
+Save it then start Gaps with <pre># launchctl load org.user.gaps.plist</pre>
+
+Launch the browser to http://localhost:8484/ and configure.
 
 Open your preferred browser and navigate to [http://localhost:8484](http://localhost:8484)
 
