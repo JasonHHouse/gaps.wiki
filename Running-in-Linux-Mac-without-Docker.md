@@ -6,7 +6,7 @@ Download the latest release of Gaps as a Jar, found on the [releases page](https
 
 Extract the zip file where you want to run Gaps.
 
-Download the latest application-custom.yml file from [master](https://github.com/JasonHHouse/gaps/blob/master/application-custom.yml)
+Download the latest application-custom.yml file from [master](https://github.com/JasonHHouse/gaps/blob/master/application-custom.yml) or use the one packaged in the release GapsAsJar.zip
 
 ## On Linux
 
