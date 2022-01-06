@@ -8,9 +8,19 @@ Extract the zip file where you want to run Gaps.
 
 Download the latest application-custom.yml file from [master](https://github.com/JasonHHouse/gaps/blob/master/application-custom.yml)
 
+## On Linux
+
+
+In <pre> ~/GapsAsJar/application-custom.yml</pre> change the following:
+<pre>storageFolder: ~/GapsAsJar/data #Change to folder that gaps has permission to read, write, and delete in.</pre>
+
+Run ./startOnLinuxAndMac.sh
+
+Open your preferred browser and navigate to [http://localhost:8484](http://localhost:8484)
+
+## On Mac
+
 In <pre>/Applications/GapsAsJar/application-custom.yml</pre> change the following:
-<pre>url: jdbc:sqlite:/Applications/GapsAsJar/data/gaps.db #Change to folder that gaps has permission to read, write, and delete in.</pre>
-and
 <pre>storageFolder: /Applications/GapsAsJar/data #Change to folder that gaps has permission to read, write, and delete in.</pre>
 
 in <pre>~/Library/LaunchAgents</pre> create the file: <pre>org.user.gaps.plist</pre> with the following content:
@@ -50,8 +60,6 @@ in <pre>~/Library/LaunchAgents</pre> create the file: <pre>org.user.gaps.plist</
 ```
 
 Save it then start Gaps with <pre># launchctl load org.user.gaps.plist</pre>
-
-Launch the browser to http://localhost:8484/ and configure.
 
 Open your preferred browser and navigate to [http://localhost:8484](http://localhost:8484)
 
