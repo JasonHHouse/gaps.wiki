@@ -6,19 +6,21 @@ Download the latest release of Gaps as a Jar, found on the [releases page](https
 
 Extract the zip file where you want to run Gaps.
 
-Download the latest application-custom.yml file from [master](https://github.com/JasonHHouse/gaps/blob/master/application-custom.yml) or use the one packaged in the release GapsAsJar.zip
-
 ## On Linux
 
+Create and change the folder permissions so that Gaps can read, write, and delete in it.
 
-In <pre> ~/GapsAsJar/application-custom.yml</pre> change the following:
-<pre>storageFolder: ~/GapsAsJar/data #Change to folder that gaps has permission to read, write, and delete in.</pre>
+<pre>Run ./startOnLinuxAndMac.sh -f {storageFolder} </pre> 
 
-Run ./startOnLinuxAndMac.sh
+For help run
+
+<pre>Run ./startOnLinuxAndMac.sh -h </pre> 
 
 Open your preferred browser and navigate to [http://localhost:8484](http://localhost:8484)
 
 ## On Mac
+
+Download the latest application-custom.yml file from [master](https://github.com/JasonHHouse/gaps/blob/master/application-custom.yml)
 
 In <pre>/Applications/GapsAsJar/application-custom.yml</pre> change the following:
 <pre>storageFolder: /Applications/GapsAsJar/data #Change to folder that gaps has permission to read, write, and delete in.</pre>
